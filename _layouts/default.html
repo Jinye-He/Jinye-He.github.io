@@ -14,7 +14,7 @@ layout: compress
   <body>
 
     {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    {% if site.data.navigation.main and site.data.navigation.main.size > 0 %}{% include masthead.html %}{% endif %}
 
     {{ content }}
 
