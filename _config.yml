@@ -10,7 +10,7 @@
 title                    : "Jinye He/Personal Page"
 #title_separator          : "-"
 name                     : &name "Jinye He"
-description              : &description "PhD Student"
+description              : &description "Cryptography PhD Student at the University of Virginia"
 url                      : "https://Jinye-He.github.io" # the base hostname & protocol for your site e.g. "https://jinye-he.github.io/"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Jinye-He/Jinye-He.github.io"
@@ -82,11 +82,11 @@ analytics:
 author:
   name             : "Jinye He"
   avatar           : "jinyehe.png"
-  bio              : "PhD Student"
+  bio              : "Cryptography PhD Student"
   location         : "Charlottesville, VA"
-  #employer         :
+  employer         : "University of Virginia"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  #googlescholar    : "http://yourfullgooglescholarurl.com"
+  googlescholar    : "https://scholar.google.com/citations?user=rghj_H4AAAAJ"
   email            : Jin-yeHe@outlook.com
   #researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
